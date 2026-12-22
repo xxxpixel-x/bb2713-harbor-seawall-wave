@@ -1,0 +1,8 @@
+{
+  "frames": 384,
+  "vmaf_mean": 99.34555819791667,
+  "vmaf_min": 97.282215,
+  "mae_rgb8_worst": 1.0564872685185185,
+  "mae_worst_frame": 190,
+  "mae_rgb8_mean": 0.8753928750957808
+}

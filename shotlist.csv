@@ -1,0 +1,2 @@
+shot,start,end,frames,fps,duration,resolution,sound,camera,events,sequence,output
+shot_01,1,384,384,24,16.000s,1920x1080,silent,East pier / locked,001-065 正面接近 | 066-109 受阻爬升 | 110-165 越顶冲高 | 166-239 水冠散落回淋 | 240-384 沿壁及右端退水携沫,04_render/shot_01/%04d.png,07_output/BB2713_final_16s_24fps.mp4
